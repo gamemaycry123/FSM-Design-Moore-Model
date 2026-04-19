@@ -64,4 +64,4 @@ The output is based only on the current state (Moore Model), making it stable an
 ---
 
 ## 👨‍💻 Author
-Your Name
+sathyajith s 
